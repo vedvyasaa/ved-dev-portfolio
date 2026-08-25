@@ -1,0 +1,26 @@
+export const siteConfig = {
+  name: 'Ved Prakash Sahu',
+  shortName: 'Ved Sahu',
+  title: 'Software Engineer | React.js Developer | Full-Stack Developer',
+  description:
+    'React-focused software engineer with 2+ years of experience building scalable dashboards, APIs, and data-driven applications. Currently expanding into Python, FastAPI, and Generative AI.',
+  url: 'https://ved-portfolio.vercel.app',
+  ogImage: '/og-image.png',
+  location: 'Chhattisgarh, India',
+  email: 'vedprakashsahu@example.com',
+  github: 'https://github.com/VedSahu',
+  linkedin: 'https://linkedin.com/in/ved-prakash-sahu',
+  resumeUrl: '/resume/ved-prakash-sahu-resume.pdf',
+  keywords: [
+    'React Developer',
+    'Next.js Developer',
+    'Full-Stack Developer',
+    'Software Engineer',
+    'TypeScript',
+    'Node.js',
+    'Frontend Engineer',
+    'JavaScript Developer',
+    'AI Engineering',
+    'FastAPI',
+  ],
+} as const;
