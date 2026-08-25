@@ -79,12 +79,12 @@ export function ProjectCard({
       </div>
 
       {/* Content */}
-      <div className="flex flex-1 flex-col gap-4 p-5">
+      <div className="flex flex-1 flex-col gap-5 p-6 sm:p-7">
         {/* Header */}
-        <div className="flex items-start justify-between gap-3">
-          <div className="flex flex-col gap-1.5">
+        <div className="flex items-start justify-between gap-4">
+          <div className="flex flex-col gap-2">
             <h3
-              className="text-base font-semibold transition-colors duration-200 group-hover:text-[var(--accent)]"
+              className="text-lg font-bold tracking-tight transition-colors duration-200 group-hover:text-[var(--accent)]"
               style={{ color: 'var(--text-primary)' }}
             >
               {project.title}
@@ -129,14 +129,14 @@ export function ProjectCard({
 
         {/* Description */}
         <p
-          className="flex-1 text-sm leading-relaxed"
+          className="flex-1 text-sm leading-relaxed md:text-base"
           style={{ color: 'var(--text-secondary)' }}
         >
           {project.description}
         </p>
 
         {/* Tech stack */}
-        <div className="flex flex-wrap gap-1.5 pt-1">
+        <div className="flex flex-wrap gap-2 pt-2">
           {project.tech.slice(0, 5).map((tech) => (
             <span
               key={tech}
@@ -164,7 +164,7 @@ export function ProjectCard({
         {/* View case study */}
         <Link
           href={`/projects/${project.slug}`}
-          className="mt-auto flex items-center gap-1 pt-1 text-xs font-medium transition-all duration-200 hover:gap-2"
+          className="mt-auto flex items-center gap-1.5 pt-4 text-sm font-semibold transition-all duration-200 hover:gap-2.5"
           style={{ color: 'var(--accent)' }}
           aria-label={`View ${project.title} case study`}
         >

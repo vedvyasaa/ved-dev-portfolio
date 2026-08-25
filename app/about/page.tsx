@@ -53,7 +53,7 @@ export default function AboutPage() {
     <>
       {/* Hero */}
       <section
-        className="relative overflow-hidden pt-16 pb-20"
+        className="relative overflow-hidden py-20 md:py-28"
         style={{ background: 'var(--gradient-subtle)' }}
       >
         <div
@@ -199,7 +199,7 @@ export default function AboutPage() {
             {philosophy.map(({ icon: Icon, title, body }) => (
               <StaggerItem key={title}>
                 <div
-                  className="card flex h-full flex-col gap-4 p-6"
+                  className="card flex h-full flex-col gap-5 p-6 sm:p-7"
                   style={{ background: 'var(--bg-card)' }}
                 >
                   <div

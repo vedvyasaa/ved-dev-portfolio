@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Github, ExternalLink } from 'lucide-react';
+import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { FadeIn } from '@/Components/animations/FadeIn';
 import { Badge } from '@/Components/ui/Badge';
 import { getProjectBySlug, getProjectSlugs } from '@/data/projects';
@@ -111,7 +111,7 @@ export default async function ProjectCaseStudyPage({
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium transition-all hover:opacity-90 active:scale-95"
                   style={{ background: 'var(--accent)', color: '#fff' }}
                 >
-                  <Github size={15} />
+                  <span className="text-xs font-semibold">GH</span>
                   View on GitHub
                 </a>
               )}

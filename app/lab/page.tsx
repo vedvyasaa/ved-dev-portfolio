@@ -23,7 +23,7 @@ export default function LabPage() {
     <>
       {/* Header */}
       <section
-        className="relative pt-16 pb-20 overflow-hidden"
+        className="relative py-20 md:py-28 overflow-hidden"
         style={{ background: 'var(--gradient-subtle)' }}
       >
         <div className="absolute inset-0 hero-grid opacity-20 pointer-events-none" aria-hidden />
@@ -88,7 +88,7 @@ export default function LabPage() {
               return (
                 <StaggerItem key={lab.id}>
                   <div
-                    className="card p-6 flex flex-col gap-4 h-full"
+                    className="card flex h-full flex-col gap-5 p-6 sm:p-7"
                     style={{ background: 'var(--bg-card)' }}
                   >
                     <div className="flex items-start justify-between gap-3">

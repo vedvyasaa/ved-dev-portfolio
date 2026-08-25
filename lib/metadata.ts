@@ -50,6 +50,6 @@ export function generatePageMetadata({
     robots: noIndex
       ? { index: false, follow: false }
       : { index: true, follow: true },
-    keywords: siteConfig.keywords,
+    keywords: [...siteConfig.keywords],
   };
 }

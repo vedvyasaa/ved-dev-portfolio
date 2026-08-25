@@ -25,7 +25,7 @@ export function ExperienceTimeline({ experiences, compact = false }: ExperienceT
 
             {/* Right: content */}
             <div
-              className="card flex-1 p-6 mb-2"
+              className="card flex-1 p-6 sm:p-7 mb-2"
               style={{ background: 'var(--bg-card)' }}
             >
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">

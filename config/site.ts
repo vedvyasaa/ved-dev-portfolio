@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: 'Ved Prakash Sahu',
-  shortName: 'Ved Sahu',
+  shortName: 'VedPrakash',
   title: 'Software Engineer | React.js Developer | Full-Stack Developer',
   description:
     'React-focused software engineer with 2+ years of experience building scalable dashboards, APIs, and data-driven applications. Currently expanding into Python, FastAPI, and Generative AI.',

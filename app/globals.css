@@ -178,7 +178,7 @@ code {
 }
 
 .section {
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: clamp(5rem, 10vw, 8rem);
 }
 
 /* =============================================

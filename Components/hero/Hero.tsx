@@ -56,7 +56,7 @@ export function Hero() {
                   style={{ background: 'var(--accent)' }}
                 />
               </span>
-              Open to remote opportunities
+              Open to hybrid opportunities
             </span>
           </motion.div>
 
@@ -166,7 +166,6 @@ export function Hero() {
               className="flex items-center gap-1.5 text-sm transition-colors duration-200 hover:text-[var(--text-primary)]"
               style={{ color: 'var(--text-secondary)' }}
             >
-
               GitHub
             </a>
             <span style={{ color: 'var(--border)' }}>·</span>

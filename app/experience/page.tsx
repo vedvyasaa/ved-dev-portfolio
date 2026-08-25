@@ -16,7 +16,7 @@ export default function ExperiencePage() {
     <>
       {/* Page header */}
       <section
-        className="relative pt-16 pb-20 overflow-hidden"
+        className="relative py-20 md:py-28 overflow-hidden"
         style={{ background: 'var(--gradient-subtle)' }}
       >
         <div className="absolute inset-0 hero-grid opacity-20 pointer-events-none" aria-hidden />
