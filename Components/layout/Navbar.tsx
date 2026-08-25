@@ -38,13 +38,13 @@ export function Navbar() {
     <>
       <header
         className={cn(
-          'navbar w-full',
+          'navbar',
           scrolled ? 'shadow-lg' : '',
         )}
         role="banner"
       >
         <nav
-          className="container flex items-center justify-between h-full"
+          className="flex h-full items-center justify-between px-4 sm:px-6 md:px-8"
           aria-label="Main navigation"
         >
           {/* Logo */}

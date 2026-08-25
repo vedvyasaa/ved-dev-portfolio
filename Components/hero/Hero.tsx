@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { ArrowRight, Download, Mail, Sparkles } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 
-const techStack = ['React', 'Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'AI'];
+const techStack = ['React', 'Next.js', 'JavaScript', 'Node.js', 'PostgreSQL', 'Postman', 'Github'];
 
 export function Hero() {
   return (
@@ -72,6 +72,7 @@ export function Hero() {
             <span className="gradient-text">modern web</span>{' '}
             experiences.
           </motion.h1>
+          Software Engineer building , data-driven web applications.
 
           {/* Supporting text */}
           <motion.p
@@ -81,9 +82,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3, ease: [0.25, 0.4, 0.25, 1] }}
           >
-            React-focused software engineer with 2+ years of experience building scalable
-            dashboards, APIs, and data-driven applications. Currently expanding into Python,
-            FastAPI, and Generative AI.
+            React.js / Frontend Engineer with 2+ years of experience building dashboards, data-driven applications, and REST APIs. Skilled in React.js, JavaScript, Material UI, Redux Toolkit, and Node.js.
           </motion.p>
 
           {/* Tech stack line */}
