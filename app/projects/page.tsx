@@ -40,7 +40,7 @@ export default function ProjectsPage() {
               className="font-bold mb-6 max-w-2xl text-balance"
               style={{ color: 'var(--text-primary)' }}
             >
-              Things I've built
+              Things I have built
             </h1>
             <p
               className="text-lg leading-relaxed max-w-xl"
