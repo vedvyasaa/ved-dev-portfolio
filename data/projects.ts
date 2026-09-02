@@ -2,227 +2,120 @@ import type { Project } from '@/types/project';
 
 export const projects: Project[] = [
   {
-    slug: 'analytics-dashboard',
-    title: 'Analytics Dashboard',
+    slug: 'marketplace-literacy-ibitf',
+    title: 'Marketplace Literacy — IBITF',
     description:
-      'A real-time data analytics dashboard with interactive charts, role-based access control, and live metric streaming.',
+      'Grassroots Financial & Consumer Literacy Platform serving Self-Help Group (SHG) members across Chhattisgarh.',
     longDescription:
-      "Built for a SaaS product, this dashboard gives teams a bird's-eye view of key business metrics. It consumes WebSocket streams for live updates, integrates with a PostgreSQL backend, and uses MUI DataGrid for large tabular datasets.",
+      'A production-grade React 19 + Vite application delivering financial-literacy tooling to SHG members statewide. Features high-performance data tables, geographic visualizations, and automated reporting.',
     category: 'Full-Stack',
-    status: 'Completed',
-    featured: true,
-    tech: [
-      'React',
-      'TypeScript',
-      'Node.js',
-      'PostgreSQL',
-      'Socket.io',
-      'MUI',
-      'Express.js',
-    ],
-    github: 'https://github.com/VedSahu',
-    highlights: [
-      'Real-time metric streaming via WebSocket',
-      'Role-based access control with JWT auth',
-      'Exportable reports (CSV/PDF)',
-      'Responsive layout for desktop and tablet',
-    ],
-    overview:
-      'A production-grade analytics dashboard delivering live KPIs, historical trends, and tabular data to cross-functional teams.',
-    problem:
-      'The client needed a unified view of business metrics spread across multiple systems, with real-time visibility for operations teams.',
-    solution:
-      'Unified data through a Node.js/Express API layer backed by PostgreSQL. React frontend with socket-based live updates and MUI components.',
-    challenges:
-      'Handling high-frequency WebSocket messages without degrading UI performance required careful memoization and batched state updates.',
-    results:
-      'Reduced time-to-insight for the operations team from hours to seconds. Adopted by 3 internal teams.',
-  },
-
-  {
-    slug: 'task-management-api',
-    title: 'Task Management API',
-    description:
-      'A robust RESTful API for a task management platform built with NestJS, PostgreSQL, and JWT authentication.',
-    longDescription:
-      'Designed and built a scalable NestJS API supporting multi-tenant task management. Includes user auth, workspace isolation, task CRUD, priority queues, and activity logging.',
-    category: 'Backend',
-    status: 'Completed',
-    featured: true,
-    tech: [
-      'NestJS',
-      'TypeScript',
-      'PostgreSQL',
-      'JWT',
-      'Docker',
-      'Swagger',
-    ],
-    github: 'https://github.com/VedSahu',
-    highlights: [
-      'Multi-tenant architecture with workspace isolation',
-      'JWT-based authentication and role management',
-      'Swagger/OpenAPI documentation',
-      'Rate limiting and request validation',
-    ],
-    overview:
-      'Production-ready REST API powering a collaborative task management product with multi-tenant support.',
-    problem:
-      'Needed a secure, documented, scalable API that could support multiple client applications without code duplication.',
-    solution:
-      'NestJS modules with dependency injection, TypeORM for PostgreSQL, Passport-JWT for auth, and class-validator for request validation.',
-    challenges:
-      'Implementing workspace-level data isolation without N+1 query problems required careful query builder usage and indexing strategy.',
-    results:
-      'API serves 500+ daily active users with sub-100ms median response time.',
-  },
-
-  {
-    slug: 'ai-pdf-chat',
-    title: 'AI PDF Chat',
-    description:
-      'A RAG-powered application that lets users upload PDFs and have natural language conversations with their documents.',
-    longDescription:
-      'Leverages LangChain and a vector database to chunk, embed, and retrieve document context. FastAPI backend serves the retrieval pipeline; Next.js frontend provides the chat interface.',
-    category: 'AI',
     status: 'In Progress',
     featured: true,
     tech: [
-      'Python',
-      'FastAPI',
-      'LangChain',
-      'Next.js',
+      'React 19',
+      'Vite',
       'TypeScript',
-      'ChromaDB',
-      'OpenAI API',
+      'TanStack React Table',
+      'Leaflet',
+      'React Leaflet',
+      'Turf.js',
+      'jsPDF',
+      'AutoTable',
     ],
     github: 'https://github.com/VedSahu',
     highlights: [
-      'PDF parsing and semantic chunking pipeline',
-      'Vector similarity search with ChromaDB',
-      'Streaming chat responses via SSE',
-      'Context-aware multi-turn conversations',
+      'Architected production React 19 + Vite application from scratch for SHG members statewide',
+      'Engineered high-performance data tables with TanStack React Table — filter, sort, and paginate large participant/location datasets without UI lag',
+      'Implemented district- and state-level geographic visualizations (Leaflet, React Leaflet, Turf.js)',
+      'Automated XLSX/PDF (jsPDF + AutoTable) reporting, cutting manual report-building effort',
     ],
     overview:
-      'An AI application that transforms static PDFs into interactive knowledge bases using Retrieval-Augmented Generation.',
+      'A financial-literacy platform empowering Self-Help Group members across Chhattisgarh with interactive tools, data-driven insights, and automated reporting.',
     problem:
-      'Users struggle to extract information from long PDFs. Keyword search is inadequate for semantic questions.',
+      'SHG members needed accessible financial-literacy tooling with the ability to handle large participant and location datasets efficiently.',
     solution:
-      'LangChain RAG pipeline: parse → chunk → embed → store in ChromaDB → retrieve context → generate answer with GPT-4.',
+      'Built a React 19 + Vite SPA with TanStack React Table for performant data handling, Leaflet-based geographic visualizations, and jsPDF/AutoTable for automated report generation.',
     challenges:
-      'Optimizing chunk size and overlap for high retrieval accuracy across diverse document types.',
+      'Sustaining UI performance on large, unbounded participant/location datasets required careful table virtualization and state management strategies.',
     results:
-      'Achieved 85%+ answer accuracy on test document sets compared to 45% with naive search.',
+      'Delivered a production platform enabling statewide financial-literacy outreach with significantly reduced manual report-building effort.',
   },
 
   {
-    slug: 'e-commerce-platform',
-    title: 'E-Commerce Platform',
+    slug: 'fln-samagra-shiksha',
+    title: 'Foundational Literacy & Numeracy (FLN)',
     description:
-      'A full-stack e-commerce application with product catalog, cart, checkout flow, and order management.',
+      'FLN monitoring platform tracking teacher training and program progress across schools statewide for Samagra Shiksha, Government of Chhattisgarh.',
     longDescription:
-      'Complete online storefront built with Next.js App Router and a Node.js/Express backend. Includes product search, category filtering, cart management, and a mock payment gateway.',
-    category: 'Full-Stack',
-    status: 'Completed',
-    featured: true,
-    tech: [
-      'Next.js',
-      'TypeScript',
-      'Node.js',
-      'MongoDB',
-      'Express.js',
-      'Tailwind CSS',
-    ],
-    github: 'https://github.com/VedSahu',
-    highlights: [
-      'Server-side rendering for product pages (SEO)',
-      'Optimistic UI updates for cart operations',
-      'Admin dashboard for inventory management',
-      'Mobile-first responsive design',
-    ],
-    overview:
-      'A production-ready e-commerce storefront with SSR product pages and a full order lifecycle.',
-    problem:
-      "Client needed a custom storefront with better SEO than their existing platform.",
-    solution:
-      'Next.js SSR/SSG for product pages. MongoDB for flexible product schema. JWT cart persistence.',
-    challenges:
-      'Managing cart state across server and client components in App Router required a hybrid approach.',
-    results:
-      'Lighthouse performance score of 95+. 40% improvement in organic search traffic post-launch.',
-  },
-
-  {
-    slug: 'portfolio-website',
-    title: 'Developer Portfolio',
-    description:
-      'A modern, animated developer portfolio built with Next.js 16, Tailwind CSS 4, and Motion.',
-    longDescription:
-      'A modern developer portfolio built with Next.js App Router, TypeScript, Tailwind CSS v4, and Motion. Dark-first design with smooth animations, accessibility, and strong SEO.',
+      'A React 18 monitoring platform architected from scratch to track teacher training and FLN program progress across schools statewide. Leverages table virtualization, state management, and real-time analytics dashboards.',
     category: 'Frontend',
     status: 'Completed',
-    featured: false,
+    featured: true,
     tech: [
-      'Next.js',
+      'React 18',
       'TypeScript',
-      'Tailwind CSS',
-      'Motion',
-      'React Hook Form',
-      'Zod',
+      'Redux Toolkit',
+      'React Redux',
+      'TanStack React Virtual',
+      'Material React Table',
+      'TanStack React Table',
+      'ECharts',
+      'Chart.js',
+      'Recharts',
     ],
     github: 'https://github.com/VedSahu',
     highlights: [
-      'Dark/light theme with system preference detection',
-      'Smooth scroll-triggered animations',
-      'Fully accessible (WCAG AA)',
-      'Lighthouse score 95+',
+      'Architected FLN monitoring platform from scratch in React 18 for teacher training and program progress across schools',
+      'Engineered table virtualization (TanStack React Virtual) across Material React Table and TanStack React Table for performant rendering on large datasets',
+      'Directed state architecture with Redux Toolkit/React Redux across multiple dashboards',
+      'Delivered real-time analytics via ECharts, Chart.js, and Recharts for statewide progress-tracking',
     ],
     overview:
-      'A premium developer portfolio showcasing projects, experience, and AI experiments.',
+      'A full monitoring platform for the Foundational Literacy and Numeracy initiative under Samagra Shiksha, enabling statewide visibility into teacher training and program outcomes.',
     problem:
-      'Needed a professional online presence that reflects real engineering craft.',
+      'The education department needed a scalable monitoring solution to track teacher training progress and FLN outcomes across thousands of schools statewide.',
     solution:
-      'Next.js App Router, Server Components by default, and Motion for animations.',
+      'React 18 SPA with Redux Toolkit for state management, TanStack React Virtual for performant large-dataset rendering, and ECharts/Chart.js/Recharts for real-time analytics dashboards.',
     challenges:
-      'Balancing animation richness with performance and reduced-motion accessibility.',
+      'Sustaining performant rendering across multiple dashboards with high-volume datasets required table virtualization and careful state management across Redux slices.',
     results:
-      'Fully responsive, accessible, and performant across all device sizes.',
+      'Enabled statewide progress-tracking with real-time analytics dashboards adopted by education stakeholders across Chhattisgarh.',
   },
 
   {
-    slug: 'llm-api-gateway',
-    title: 'LLM API Gateway',
+    slug: 'samagra-shiksha-vsk',
+    title: 'Samagra Shiksha & VSK Platforms',
     description:
-      'A FastAPI service that provides a unified interface to multiple LLM providers with caching, rate limiting, and cost tracking.',
+      'Statewide digital education platforms and ICT-lab tracking infrastructure for Samagra Shiksha & Vidya Samiksha Kendra, Government of Chhattisgarh.',
     longDescription:
-      'Proxy service abstracting OpenAI, Anthropic, and Cohere behind a single API. Adds response caching, per-user rate limiting, token-based cost estimation, and structured logging.',
-    category: 'AI',
-    status: 'In Progress',
-    featured: false,
+      'Interactive React.js UI components and REST API integrations powering statewide digital education platforms and ICT-lab tracking. Delivered data-driven monitoring views for stakeholder evaluation and policy decisions.',
+    category: 'Full-Stack',
+    status: 'Completed',
+    featured: true,
     tech: [
-      'Python',
-      'FastAPI',
-      'Redis',
-      'PostgreSQL',
-      'Docker',
-      'OpenAI API',
+      'React.js',
+      'REST APIs',
+      'JavaScript',
+      'HTML',
+      'CSS',
     ],
     github: 'https://github.com/VedSahu',
     highlights: [
-      'Multi-provider LLM routing with fallback',
-      'Semantic response caching via Redis',
-      'Cost and token usage tracking per user',
-      'OpenAPI-compatible interface',
+      'Built interactive React.js UI components and REST API integrations for statewide digital education platforms',
+      'Developed ICT-lab tracking infrastructure for program monitoring',
+      'Delivered data-driven monitoring views enabling stakeholders to evaluate program implementation',
+      'Guided policy decisions through actionable, data-backed insights',
     ],
     overview:
-      'A production-ready LLM gateway abstracting provider complexity and adding cross-cutting concerns.',
+      'A suite of React.js-powered platforms for Samagra Shiksha and Vidya Samiksha Kendra, providing interactive dashboards and ICT-lab tracking for Chhattisgarh\'s education ecosystem.',
     problem:
-      'Switching LLM providers requires code changes across multiple services.',
+      'The education department needed modern web interfaces to monitor program implementation across the state and guide data-informed policy decisions.',
     solution:
-      'FastAPI proxy with provider-agnostic request/response schema and pluggable provider adapters.',
+      'Built React.js UI components with REST API integrations for interactive monitoring views, ICT-lab tracking, and stakeholder-facing dashboards.',
     challenges:
-      'Implementing semantic caching without degrading response quality for nuanced prompts.',
+      'Integrating with multiple existing government data systems while maintaining a consistent, accessible UI across different platform requirements.',
     results:
-      'Reduced LLM API costs by ~30% through cache hits on repeated queries.',
+      'Delivered production monitoring views adopted by stakeholders to evaluate program implementation and guide statewide policy decisions.',
   },
 ];
 
