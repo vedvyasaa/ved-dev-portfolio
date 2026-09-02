@@ -68,9 +68,9 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 0.4, 0.25, 1] }}
           >
-            Software Engineer building{' '}
-            <span className="gradient-text">modern web</span>{' '}
-            experiences.
+            Software Engineer Building{' '}
+            <span className="gradient-text">Modern Web</span>{' '}
+            Experiences.
           </motion.h1>
           Software Engineer building , data-driven web applications.
 
