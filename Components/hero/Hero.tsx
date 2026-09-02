@@ -129,7 +129,7 @@ export function Hero() {
               href="/projects"
               id="hero-view-projects"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold transition-all duration-200 hover:opacity-90 active:scale-95"
-              style={{ background: 'var(--accent)', color: '#fff' }}
+              style={{ background: 'var(--accent)', color: '#fff', marginTop: '0.8rem' }}
             >
               View Projects
               <ArrowRight size={15} />
@@ -142,6 +142,7 @@ export function Hero() {
               style={{
                 border: '1px solid var(--border)',
                 color: 'var(--text-primary)',
+                marginTop: '0.8rem'
               }}
             >
               <Download size={15} />
@@ -163,7 +164,8 @@ export function Hero() {
               aria-label="GitHub"
               id="hero-github"
               className="flex items-center gap-1.5 text-sm transition-colors duration-200 hover:text-[var(--text-primary)]"
-              style={{ color: 'var(--text-secondary)' }}
+              style={{ color: 'var(--text-secondary)', marginTop: "0.8rem" }}
+
             >
               GitHub
             </a>
@@ -175,7 +177,7 @@ export function Hero() {
               aria-label="LinkedIn"
               id="hero-linkedin"
               className="flex items-center gap-1.5 text-sm transition-colors duration-200 hover:text-[var(--text-primary)]"
-              style={{ color: 'var(--text-secondary)' }}
+              style={{ color: 'var(--text-secondary)', marginTop: "0.8rem" }}
             >
 
               LinkedIn
@@ -186,7 +188,7 @@ export function Hero() {
               aria-label="Email"
               id="hero-email"
               className="flex items-center gap-1.5 text-sm transition-colors duration-200 hover:text-[var(--text-primary)]"
-              style={{ color: 'var(--text-secondary)' }}
+              style={{ color: 'var(--text-secondary)', marginTop: "0.8rem" }}
             >
               <Mail size={16} />
               Email
